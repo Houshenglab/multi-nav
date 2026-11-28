@@ -2,6 +2,8 @@
 
 Houshenglab 出品。一个轻量网页多点导航工具，直接打开 `index.html` 使用。
 
+**[产品官网](https://test.mibhr.cn/multi-nav/) · [GitHub 源码](https://github.com/Houshenglab/multi-nav)**
+
 软件免费开源，遵循 MIT 许可；地图与第三方服务遵循各自的使用条款。
 
 ## 支持作者
