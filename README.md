@@ -7,3 +7,5 @@ Houshenglab 出品。一个轻量网页多点导航工具，直接打开 `index.
 ## 支持作者
 
 **Houshenglab 出品 · 软件永久免费、开源。** 喜欢这个工具的话，欢迎在 GitHub 点个 Star；如果它节省了你的时间，也欢迎自愿请作者喝杯咖啡。打赏不是使用条件，不影响任何功能。
+
+[微信扫码赞赏 · 请 Houshenglab 喝杯咖啡](https://github.com/Houshenglab/Synapse-releases/releases/download/v1.1.138-build146/Houshenglab-WeChat-tip.png)
